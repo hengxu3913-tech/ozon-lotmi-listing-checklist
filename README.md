@@ -2,6 +2,12 @@
 
 毛熊上架宝专注于 Ozon / Lotmi 精铺上架。从 1688、淘宝、天猫、拼多多、Ozon、Lotmi 采集商品，用 AI 制作俄语商品图和视频，写好俄语标题、商品描述、商品卖点、商品标签，一键把商品上架到 OZON 或 Lotmi 店铺销售。
 
+**[在微软 Edge 加载项商店安装毛熊上架宝 ↗](https://microsoftedge.microsoft.com/addons/detail/ljnlpkpbjmkodkgkcjlkgcdhfebibhhg)**　·　[官网安装教程](https://www.thebear.cn/docs/plugin-tutorial/#install)
+
+用电脑上的 Microsoft Edge 打开上方链接。核对扩展名称和开发者均为“毛熊上架宝”，点「获取」，阅读权限提示后选择「添加扩展」。如果商店搜索暂时没有结果，可以直接打开这个详情页。安装后从浏览器的扩展菜单打开毛熊上架宝，登录再采集商品。
+
+请按实际使用选择一种安装方式。已有本地解压版时，先核对并保存手头的商品资料，避免两个版本同时处理同一商品。
+
 先看同款原图和成品，再拿白色、粉色两款手机支架试一次。**每个颜色的图文怎么做对？一款资料不全，怎么只补交这一款？** 下面是[毛熊上架宝](https://www.thebear.cn/)团队的实操，商品评分与双色支架回执均来自 Ozon。
 
 **[打开两款商品核对表](two-variants.csv)** · **[在线试一遍](https://www.thebear.cn/guides/choose-ozon-listing-tool/#mx-trial-44)** · [看 49 秒操作实录](https://www.thebear.cn/assets/seller-cases-v1/stand-44.mp4)
