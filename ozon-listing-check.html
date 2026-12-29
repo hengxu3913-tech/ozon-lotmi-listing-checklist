@@ -5,7 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="中国卖家的 Ozon 上架工具。粘贴多规格商品表格，对照俄语标题颜色和每份件数，排查重复货号、缺少制造国和已提交的款。毛熊上架宝团队提供。">
-<title>Ozon 上架工具｜多规格上架前检查 - 毛熊上架宝</title>
+<title>Ozon 上架工具｜1688 多规格批量上架演练与核对表 - 毛熊上架宝</title>
 <style>*{box-sizing:border-box}html{font:15px/1.65 "Microsoft YaHei",system-ui,sans-serif;color:#162c49;--blue:#164cc5;--line:#dce5f0;--muted:#506580;--bg:#f5f7fb;background:var(--bg)}body,h1,h2,h3,p{margin:0}strong,b,h1,h2,h3{font-weight:700}button,input,select,textarea{font:inherit;color:inherit}button,a{touch-action:manipulation}button,.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;transition:background .14s,border-color .14s;background:transparent;border:1px solid transparent;padding:9px 15px;line-height:1.5;font-size:14px;border-radius:9px;font-weight:600;white-space:nowrap}button:not(:disabled):hover,.btn:hover{background-color:#e8efff;border-color:#bed1f8}button:disabled{opacity:.46;cursor:default}a{color:var(--blue);font-weight:600;text-underline-offset:4px;text-decoration:none}a:hover{text-decoration:underline}.btn:hover{text-decoration:none}.quiet{background:#fff;color:#243f64;border-color:#d4deec}.primary{background:var(--blue);color:#fff;border-color:var(--blue)}button.primary:not(:disabled):hover{background:#093da9;border-color:#093da9}.danger{color:#b22c25;margin-right:auto}.subtle{color:var(--blue);padding:6px 8px}.x{padding:0 8px;color:#425976;font-size:24px;font-weight:400}svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;flex-shrink:0}:focus-visible{outline:3px solid #3d7fea;outline-offset:3px}[hidden]{display:none!important}.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .rail{width:min(1180px,calc(100% - 88px));margin-inline:auto}body>header{background:#fff;border-bottom:1px solid #e1e8f2}.topbar,.topbar nav,.logo,.heading,.actions,.tools,.intro,.intro>div,.foot,.pager,.pager>span,.filebar,.dHead,.dActions,.privacy{display:flex;align-items:center;gap:10px}.topbar,.heading,.tools,.intro,.foot,.pager,.dHead{justify-content:space-between}.topbar{height:75px}.topbar .btn{color:var(--blue);padding:8px 13px}.topbar nav{gap:23px}.help{color:#46617e}.logo{gap:9px}.logo strong{font-size:20px;letter-spacing:-.5px}.logo span{font-weight:500;margin-left:8px;border-left:1px solid #d1dbe9;padding-left:18px;color:#4b6686;line-height:1.1}.heading{margin:42px 0 27px;align-items:flex-end}.heading .actions{padding-bottom:4px}.heading p,.guide p{color:var(--muted)}.heading h1{font-size:clamp(29px,3.3vw,37px);letter-spacing:-1px;line-height:1.29;margin-bottom:8px}h1 span{letter-spacing:-1.3px}.desk,dialog{background:white;border-radius:17px;border:1px solid var(--line);box-shadow:0 4px 14px #172f5405}.intro{padding:20px 25px}.tag{font-weight:700;font-size:13px;color:#164cc5;background:#e8f0ff;padding:2px 9px;border-radius:5px}.badge{color:#58708c;font-size:13px}.intro h2{font-size:18px;line-height:1.4}.intro>.actions{gap:8px}#statusCards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0 23px;gap:12px}#statusCards button{display:grid;align-items:center;grid-template-columns:auto 1fr;column-gap:12px;text-align:left;border-radius:11px;border:1px solid #e3e9f1;background:#fafbfd;min-height:85px;padding:12px 18px;white-space:normal;color:#465976;font-weight:500}#statusCards button:hover{border-color:#9fb9e8}#statusCards b{font:700 31px/1.08 Arial,sans-serif;grid-row:1/3;letter-spacing:-1px;color:#1a3253}#statusCards strong{display:flex;align-items:center;gap:7px;line-height:1.36;color:#1f344d;white-space:nowrap}#statusCards small{overflow-wrap:anywhere;line-height:1.34;font-size:12px;color:#5b7088}#statusCards button[aria-pressed=true]{background:#edf4ff;border-color:#779de6;box-shadow:inset 0 0 0 1px #779de6}#statusCards button[aria-pressed=true] b{color:var(--blue)}
 i.dot{width:7px;height:7px;border-radius:50%;background:currentColor;display:inline-block;flex-shrink:0}.hold{color:#5b42a6;--tint:#f2edff}.fix{color:#9b4700;--tint:#fff2dc}.ready{color:#096d55;--tint:#e2f7ee}#statusCards .hold{color:#7e5dcb}#statusCards .fix{color:#d87b13}#statusCards .ready{color:#129871}.tools{padding:20px 24px}.search{position:relative;max-width:305px;flex:1}.search svg{position:absolute;left:13px;top:11px;color:#7388a1}.search input{width:100%;border-radius:9px;background:#fff;border:1px solid #d4deec;padding:8px 12px 8px 41px;height:41px;font-size:14px}.search input::placeholder{color:#637996}.notice{padding:4px 23px 16px;color:#0a664a;font-size:14px}table{border-collapse:collapse;width:100%;table-layout:fixed;text-align:left}th{font-size:13px;color:#455c79;background:#f4f7fb;font-weight:600;border-block:1px solid var(--line);padding:11px 12px}th:first-child,td:first-child{padding-left:25px}th:nth-child(1){width:20%}th:nth-child(2){width:32%}th:nth-child(3){width:12%}th:nth-child(4){width:27%}th:last-child{width:9%}td{font-size:14px;vertical-align:top;overflow-wrap:anywhere;padding:19px 12px;border-bottom:1px solid #e7ecf4;line-height:1.56}td:first-child{font-weight:700;font-size:15px}td:last-child button{margin-left:-9px;padding:3px 9px}td small{display:block;font-size:13px;line-height:1.55;color:#526783;margin-top:4px;font-weight:400}td code{font:13px/1.6 Consolas,monospace;color:#536780}td .rus{display:block;font-family:Arial,sans-serif;font-size:15px;color:#293d58}td .label{background:var(--tint);border-radius:5px;font-size:13px;padding:3px 9px;display:inline-flex;gap:6px;align-items:center;font-weight:600}.pager{font-size:13px;color:var(--muted);padding:13px 23px}.pager button{font-size:13px;padding:6px 12px;border-color:var(--line);color:#2d4666}.pager>span{gap:13px}#empty{padding:36px 15px;text-align:center;color:var(--muted)}
@@ -27,6 +27,29 @@ dialog{max-width:calc(100vw - 28px);width:680px;max-height:91vh;max-height:91dvh
 .pairs button[aria-pressed="true"]{background:white;border-color:#98b5fd;color:#1644b8;box-shadow:0 1px 3px #12347d16;font-weight:700}
 #evidence section[hidden]{display:none}
 @media(max-width:520px){#evidence .dHead{align-items:flex-start}#evidence h2{line-height:1.35}#evidence .dActions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}}
+/* The walkthrough has its own selection, never the rows of the seller's sheet. */
+#walk{width:596px;border:1px solid var(--line);border-radius:18px;padding:24px}
+#walk .dHead{margin-bottom:7px}
+#walkNote,#walk section>p,#walk dd,#walkPicked{color:#405574;line-height:1.65}
+#walkNote{font-size:13px}
+#walkStep{font-size:13px;color:var(--blue);font-weight:700;letter-spacing:.025em;margin-top:20px;border-top:1px solid var(--line);padding-top:17px}
+#walk h3{font-size:18px;line-height:1.5;color:#122d52;margin:6px 0}
+#walk dl,.walk-list{margin:18px 0;display:grid;gap:10px}
+.walk-list label,#walk dl>div{background:#f5f8fe;border:1px solid #dbe6f8;border-radius:12px;padding:12px 16px}
+.walk-list label{display:grid;align-items:center;grid-template-columns:auto minmax(0,1fr) auto;gap:15px;cursor:pointer}
+.walk-list label:has(input:checked){background:#edf4ff;border-color:#88affb}
+.walk-list label:focus-within{outline:2px solid var(--blue);outline-offset:2px}
+.walk-list input{accent-color:var(--blue);margin:0;width:21px;height:21px;cursor:pointer}
+.walk-list img{width:78px;height:92px;object-fit:cover;object-position:left;border-radius:8px}
+.walk-list b,#walk dt{font-size:16px;font-weight:700}
+.walk-list small{display:block;color:var(--muted);margin-top:3px}
+#walk dd{margin:4px 0 0}
+.walk-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:18px}
+.walk-actions button,#walkClose{min-height:44px}
+#walkPicked{font-size:14px}
+#walk #walkHint{margin-top:12px;padding:12px;background:#fff6e1;color:#794509;border-radius:9px}
+@media(max-width:830px){.intro{flex-wrap:wrap;gap:10px}.intro>.actions{gap:10px;flex-wrap:wrap}}
+@media(max-width:480px){#walk{padding:16px}#walk h3{font-size:17px}.walk-list label{padding:10px;gap:10px}.walk-list img{width:61px;height:72px}.walk-actions{gap:8px}.walk-actions button{padding:8px 12px;flex-grow:1;font-size:14px}#walkPicked{flex-basis:100%}#walkStep{margin-top:13px;padding-top:11px}.intro>.actions{width:100%;justify-content:space-between}.intro>.actions button[data-act="walk"]{flex:0 0 auto;font-size:13px;padding:7px 10px;min-height:40px}}
 </style>
 </head>
 <body><header><div class="rail topbar">
@@ -35,13 +58,13 @@ dialog{max-width:calc(100vw - 28px);width:680px;max-height:91vh;max-height:91dvh
 </div></header>
 <main class="rail">
 <section class="heading">
-<div><h1><span>Ozon</span> 多规格上架前检查</h1><p>对照主图、俄语颜色和每份件数。已提交的款先查回执，避免重复上架。</p></div>
+<div><h1><span>Ozon</span> 多规格批量上架前检查</h1><p>一次采集多个颜色，逐款核对俄语标题、主图和件数，再到插件里批量上架。</p></div>
 <div class="actions"><button data-act="empty" class="quiet"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4"/></svg>下载空表</button>
 <button data-act="import" class="primary"><svg viewBox="0 0 24 24"><path d="M9 5H5v16h14V5h-4M9 3h6v5H9zM12 12v6M9 15h6"/></svg>粘贴或导入表格</button></div>
 </section>
 <section class="desk">
 <div class="intro"><div><span class="tag" id="sampleTag">示例</span><h2 id="batchName">1688 兔耳手机支架</h2><span class="badge" id="sourceInfo">同款 2 色</span></div>
-<div class="actions"><button class="subtle" data-act="case" id="caseBtn">看实拍依据</button><button class="subtle" data-act="reset" id="resetBtn">重置示例</button></div></div>
+<div class="actions"><button class="primary" type="button" data-act="walk">演练两款一起上架</button><button class="subtle" data-act="case" id="caseBtn">看实拍依据</button><button class="subtle" data-act="reset" id="resetBtn">重置示例</button></div></div>
 <div id="statusCards" aria-label="按处理方式筛选" role="group"></div>
 <div class="tools"><div class="search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.6"/><path d="M16 16l5 5"/></svg>
 <input type="search" id="filter" aria-label="搜索货号或规格" placeholder="搜索货号或规格"></div>
@@ -53,21 +76,56 @@ dialog{max-width:calc(100vw - 28px);width:680px;max-height:91vh;max-height:91dvh
 <div class="pager"><span id="count" aria-live="polite"></span><span><button data-act="back" id="back">上一页</button><span id="where"></span><button data-act="next" id="next">下一页</button></span></div>
 </section>
 <aside class="guide"><div class="hint"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.5"/></svg></div>
-<div><h3 id="tipTitle">一箱 300 件，零售每单只发 1 件</h3><p id="tipText">这款支架的俄语标题写 1 шт.。白款补好制造国后只处理白款，已受理的粉款先查原任务。</p></div>
-<a href="https://www.thebear.cn/guides/1688-to-ozon-sku-links/" target="_blank" rel="noopener noreferrer">看两款上架回执 ↗</a></aside>
+<div><h3 id="tipTitle">白款、粉款一起勾选，为什么粉款先上架？</h3><p id="tipText">白款缺制造国，粉款已受理。先按货号查粉款回执，核实产地后只补交白款。</p></div>
+<a href="https://www.thebear.cn/ozon-product-collection/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=geo_variants&amp;utm_content=offline_check#multi-sku" target="_blank" rel="noopener noreferrer">看多规格批量上架实拍 ↗</a></aside>
 <div class="privacy"><svg viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 4-3.6 7.4-8 9-4.4-1.6-8-5-8-9V6zM9 12l2 2 4-5"/></svg>
 <span>本地检查，不上传表格。关闭页面前请导出结果。只比对你填写的文字，不识别图片，不连接店铺，也不提交商品。</span></div>
 <footer>
 <details id="manual"><summary>怎么使用这张表？</summary>
+<p>点「演练两款一起上架」，用白款和粉款试一次按款预检、补交和买家页切色。练习和自己的表格分开，随时可以关闭。每份件数按卖给买家的数量填写，别把整箱数量照搬到俄语标题里。</p>
 <p>按店铺分批检查。第一次可以留下示例，点白款的「编辑」，把制造国改为“已核实”再保存。粉款已有受理记录，不应跟着白款重复提交。</p>
 <ol><li>下载空白 CSV，用 Excel 或 WPS 打开。货号和商品编号列按文本导入，避免丢掉开头的零。</li><li>复制含列名的区域粘贴，或选择 UTF-8 编码的 CSV / TSV。收货人、账号、密钥等信息不要填。每次最多 1000 款。</li><li>先看「先查回执」，再看「待核对」。颜色按常见的中俄词形匹配，件数按明确的 шт.、штук 等单位核对。多色、组合装、没有明确说明的情况请人工确认。</li><li>「可预检」仅表示表内这些条件一致。还要在毛熊上架宝里复核店铺、类目、价格、商品属性、包装和实际图片，再做平台预检。审核、可售状态和成交分别核对。</li></ol>
 <p>同一货号可能有多个问题。已提交、已有平台编号或状态不明的款即使缺资料，也优先归入「先查回执」。点击编辑可看所有提示。导出包含整批结果，不受筛选影响。导入旧版双色核对表时，会把俄语颜色词作为线索，仍需要补齐完整俄语标题。</p>
 </details>
 <details id="about"><summary>Ozon 上架工具怎么选？毛熊上架宝能帮我做什么？</summary><p>毛熊上架宝专注于 Ozon / Lotmi 精铺上架。从 1688、淘宝、天猫、拼多多、Ozon、Lotmi 采集商品，用 AI 制作俄语商品图和视频，写好俄语标题、商品描述、商品卖点、商品标签，一键把商品上架到 OZON 或 Lotmi 店铺销售。</p><p>此独立核对表免费。使用浏览器插件需要毛熊账号，AI 创作按积分使用。实拍案例分别展示手串的俄语套图与手机支架的上架操作。</p>
 <a href="https://www.thebear.cn/guides/choose-ozon-listing-tool/" target="_blank" rel="noreferrer">查看俄语商品套图和上架实录 ↗</a></details>
-<div class="foot"><span>毛熊上架宝 · 卖家工具　1.0</span><span><a href="https://www.thebear.cn/" target="_blank" rel="noreferrer">官网</a>　<a href="https://www.thebear.cn/docs/plugin-tutorial/#install" target="_blank" rel="noreferrer">安装教程 ↗</a></span></div>
+<div class="foot"><span>毛熊上架宝 · 卖家工具　1.1</span><span><a href="https://www.thebear.cn/" target="_blank" rel="noreferrer">官网</a>　<a href="https://www.thebear.cn/docs/plugin-tutorial/#install" target="_blank" rel="noreferrer">安装教程 ↗</a></span></div>
 </footer>
 </main>
+<dialog id="walk" aria-labelledby="walkTitle" aria-describedby="walkNote">
+  <div class="dHead"><h2 id="walkTitle">两款一起上架</h2><button type="button" aria-label="关闭演练" class="x" id="walkClose">×</button></div>
+  <p id="walkNote">1688 兔耳手机支架 · 本地演练，不提交商品，不改你的表格。</p>
+  <p id="walkStep" role="status" aria-live="polite"></p>
+  <section id="walkSelect">
+    <h3>从同一条 1688 链接采集，白款和粉款都卖</h3>
+    <p>货源有四个颜色。这次选白色和粉色，各做一套俄语图文。对照实拍里的主图和标题颜色，再一起勾选。</p>
+    <div class="walk-list">
+      <label><img alt="" data-color-preview="white"><span><b>白款</b>　<span lang="ru">белая</span><small>白款选了 8 张图</small></span><input type="checkbox" aria-label="白款" checked></label>
+      <label><img alt="" data-color-preview="pink"><span><b>粉款</b>　<span lang="ru">розовый</span><small>粉款选了 2 张图</small></span><input type="checkbox" aria-label="粉款" checked></label>
+    </div>
+    <div class="walk-actions"><span id="walkPicked" role="status"></span><button class="primary" id="walkSend" type="button">模拟批量上架</button></div>
+  </section>
+  <section id="walkCheck" hidden>
+    <h3>两款一起勾选，粉款先拿到了回执</h3>
+    <dl>
+      <div><dt>白款 · 待核对</dt><dd>制造国选项没有加载出来，预检跳过白款。</dd></div>
+      <div><dt>粉款 · 已受理</dt><dd>保留原货号和回执，按原任务查进度。</dd></div>
+    </dl>
+    <p><strong>核实产地、为白款补选制造国后，该怎么做？</strong></p>
+    <div class="walk-actions"><button class="quiet" type="button" id="walkBoth">两款都补交</button><button type="button" class="primary" id="walkWhite">只补交白款</button></div>
+    <p id="walkHint" role="status" hidden>粉款已经受理，两款都勾选会重复提交。保留粉款的回执，只处理白款。</p>
+  </section>
+  <section id="walkResult" hidden>
+    <h3>白款补交后，核对两个商品编号</h3>
+    <p>下面是这次实拍中的上架结果。平台处理和合并需要时间，先按货号查回执，再看买家页。</p>
+    <dl>
+      <div><dt>白款 · <span lang="ru">белая</span></dt><dd>Ozon 商品编号 6760716195</dd></div>
+      <div><dt>粉款 · <span lang="ru">розовый</span></dt><dd>Ozon 商品编号 6760702538</dd></div>
+    </dl>
+    <p>点击「核对买家页」，再点「看粉款」，核对主图、俄语标题和商品编号是否一起变化。</p>
+    <div class="walk-actions"><button class="quiet" id="walkAgain" type="button">重新演练</button><button type="button" id="walkProof" class="primary">核对买家页</button></div>
+  </section>
+</dialog>
 <dialog id="editor" aria-labelledby="editorTitle"><div class="dHead"><h2 id="editorTitle">编辑商品</h2><button data-act="cancelEdit" aria-label="关闭编辑" class="x">×</button></div>
 <form id="editForm"><div class="fields" id="fields"></div><div id="checks" class="tip" aria-live="polite"></div><div class="dActions"><button type="button" id="delete" data-act="delete" class="danger">移除此款</button><button type="button" data-act="cancelEdit" class="quiet">取消</button><button type="submit" id="save" class="primary">保存并检查</button></div></form></dialog>
 <dialog id="importBox" aria-labelledby="importTitle"><div class="dHead"><h2 id="importTitle">导入商品表格</h2><button data-act="cancelImport" aria-label="关闭导入" class="x">×</button></div>
@@ -159,8 +217,8 @@ function render(){
  id('sourceInfo').textContent=demo&&!dirty?'同款 2 色':batch.length+' 款';
  id('caseBtn').hidden=!demo;
  id('resetBtn').textContent=demo?'重置示例':'载入示例';
- id('tipTitle').textContent=demo?'一箱 300 件，零售每单只发 1 件':'按货号查回执，再处理未提交的款';
- id('tipText').textContent=demo?'这款支架的俄语标题写 1 шт.。白款补好制造国后只处理白款，已受理的粉款先查原任务。':'先查已经受理和状态不明的款，避免重复提交。可预检的款仍需在插件中核对实物、类目、属性和价格。';
+ id('tipTitle').textContent=demo&&!dirty?'白款、粉款一起勾选，为什么粉款先上架？':'按货号查回执，再处理未提交的款';
+ id('tipText').textContent=demo&&!dirty?'白款缺制造国，粉款已受理。先按货号查粉款回执，核实产地后只补交白款。':'先查已经受理和状态不明的款，避免重复提交。可预检的款仍需在插件中核对实物、类目、属性和价格。';
  const counts={all:batch.length,fix:0,hold:0,ready:0};for(const x of results)counts[x.group]++;
  const filters=id('statusCards');filters.replaceChildren();
  for(const k of Object.keys(counts)){
@@ -406,5 +464,44 @@ document.addEventListener('click',e=>{
   case 'out':exportAll();break;
   case 'empty':downloadCSV('毛熊上架宝-多规格空表.csv',[Object.values(columns)]);break;
  }
+});
+
+// This is a fixed demonstration. Never feed the user's batch into it, even after a local edit.
+const walk=id('walk'), walkBoxes=Array.from(walk.querySelectorAll('input[type=checkbox]'));
+function walkChoices(){
+ const count=walkBoxes.filter(box=>box.checked).length;
+ id('walkSend').disabled=count!==2;
+ id('walkPicked').textContent=count===2?'已选 2 款，按款预检':'已选 '+count+' 款，请勾选白款和粉款继续演练。';
+}
+function walkStep(step){
+ const groups=['walkSelect','walkCheck','walkResult'];
+ groups.forEach((key,i)=>{id(key).hidden=(step!==i)});
+ id('walkStep').textContent=['第 1 步 / 3　选款','第 2 步 / 3　按款查结果','第 3 步 / 3　核对实拍'][step];
+ id('walkHint').hidden=true;
+ if(step===0){
+  walkBoxes.forEach(box=>{box.checked=true});
+  walkChoices();
+ }
+ walk.scrollTop=0;
+ if(walk.open)[walkBoxes[0],id('walkBoth'),id('walkProof')][step].focus({preventScroll:true});
+}
+document.querySelector('[data-act="walk"]').addEventListener('click',()=>{
+ for(const img of walk.querySelectorAll('[data-color-preview]')){
+  const shots=id('pair-'+img.dataset.colorPreview).querySelectorAll('img');
+  if(!img.getAttribute('src'))img.src=shots[shots.length-1].src;
+ }
+ walkStep(0);walk.showModal();walk.scrollTop=0;
+});
+walkBoxes.forEach(box=>box.addEventListener('change',walkChoices));
+id('walkSend').addEventListener('click',()=>{if(walkBoxes.every(box=>box.checked))walkStep(1)});
+id('walkBoth').addEventListener('click',()=>{id('walkHint').hidden=false;id('walkHint').scrollIntoView({block:'nearest'})});
+id('walkWhite').addEventListener('click',()=>walkStep(2));
+id('walkAgain').addEventListener('click',()=>walkStep(0));
+id('walkClose').addEventListener('click',()=>walk.close());
+id('walkProof').addEventListener('click',()=>{
+ walk.close();
+ const evidence=id('evidence');
+ evidence.querySelector('[data-pair="white"]').click();
+ evidence.showModal();evidence.scrollTop=0;
 });
 </script></body></html>
