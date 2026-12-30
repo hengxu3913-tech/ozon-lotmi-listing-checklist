@@ -50,6 +50,62 @@ dialog{max-width:calc(100vw - 28px);width:680px;max-height:91vh;max-height:91dvh
 #walk #walkHint{margin-top:12px;padding:12px;background:#fff6e1;color:#794509;border-radius:9px}
 @media(max-width:830px){.intro{flex-wrap:wrap;gap:10px}.intro>.actions{gap:10px;flex-wrap:wrap}}
 @media(max-width:480px){#walk{padding:16px}#walk h3{font-size:17px}.walk-list label{padding:10px;gap:10px}.walk-list img{width:61px;height:72px}.walk-actions{gap:8px}.walk-actions button{padding:8px 12px;flex-grow:1;font-size:14px}#walkPicked{flex-basis:100%}#walkStep{margin-top:13px;padding-top:11px}.intro>.actions{width:100%;justify-content:space-between}.intro>.actions button[data-act="walk"]{flex:0 0 auto;font-size:13px;padding:7px 10px;min-height:40px}}
+/* The fixed two-colour practice is deliberately separate from the editable spreadsheet. */
+#modelCase{width:584px;padding:24px;border-radius:18px;border:1px solid var(--line)}
+#modelCase .dHead{gap:10px;margin-bottom:8px}
+#modelCase h2{line-height:1.4;text-wrap:balance}
+#modelCase p{font-size:14px;color:#455b75;line-height:1.65}
+#modelCase .pair-context{font-size:13px;color:#536888;margin:5px 0}
+#modelCase .pair-grid{display:grid;grid-template-columns:1fr 1.25fr 1.5fr;align-items:center;gap:11px 14px;margin:16px 0 12px;padding:15px 18px 17px;border-radius:14px;border:1px solid #d9e4f5;background:#f6f9fe;font-size:14px;font-variant-numeric:tabular-nums}
+#modelCase .pair-grid strong{display:flex;align-items:center;gap:8px}
+#modelCase .swatch{width:15px;height:15px;flex:none;box-shadow:inset 0 0 0 1px #53688352;background:white;border-radius:50%}
+#modelCase .swatch.pink{background:#f4b4c6}
+#modelCase .ref-val{font-weight:600;overflow-wrap:anywhere}
+#modelCase .pair-grid select{font-size:14px;color:#122d52;border:1px solid #aac1dd;background:white;border-radius:8px;min-width:0;width:100%;margin:0;padding:8px 7px;min-height:40px}
+#modelCase select[aria-invalid=true]{border-color:#c26718;background:#fff9ef}
+#modelCase select:focus-visible{outline:2px solid #164cc5;outline-offset:2px}
+#pairFeedback{margin:0;padding:12px 16px;border-radius:12px;font-size:14px;background:#e7f7f1;color:#005b46;line-height:1.6}
+#pairFeedback[data-fix=true]{background:#fff4df;color:#813e0c}
+#pairFeedback strong{display:block;margin-bottom:2px}
+#pairFeedback ul{padding-left:1.3em;margin:0}
+#modelCase .pair-buttons{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:17px 0 11px}
+#modelCase .pair-foot{margin:10px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:1020px){
+ .desk>.intro{flex-wrap:wrap}
+ .desk>.intro>.actions{flex-wrap:wrap}
+}
+@media(max-width:760px){
+ .desk>.intro>.actions{width:100%;display:grid;grid-template-columns:max-content 1fr;gap:3px 14px;align-items:center;margin:8px 0 4px}
+ .desk>.intro>.actions .subtle{min-height:36px;font-size:14px}
+ .desk>.intro>.actions button{white-space:nowrap}
+}
+@media(max-width:550px){
+ #modelCase{padding:17px}
+ #modelCase h2{font-size:18px}
+ #modelCase .pair-grid{grid-template-columns:54px 1fr minmax(122px,1.35fr);padding:12px 10px;gap:9px 6px;font-size:13px}
+ #modelCase .pair-grid select{font-size:13px;padding:7px 4px;min-height:42px}
+ #modelCase .pair-grid strong{gap:5px}
+ #modelCase .pair-buttons button{padding:9px 12px;font-size:14px}
+}
+@media(max-width:365px){
+ .desk>.intro>.actions{gap:4px 6px;grid-template-columns:1.28fr 1fr}
+ .desk>.intro>.actions button,.desk>.intro>.actions .subtle{font-size:12px;padding-inline:3px}
+ #modelCase{padding:14px;max-width:calc(100vw - 16px)}
+ #modelCase h2{font-size:16px}
+ #modelCase .pair-grid{grid-template-columns:48px 1fr minmax(107px,1.2fr);gap:9px 4px;font-size:12px;padding:12px 7px}
+ #modelCase .pair-grid select{font-size:12px;padding-inline:2px}
+ #modelCase .pair-buttons{gap:6px}
+ #modelCase .pair-buttons button{padding:9px;font-size:13px}
+}
+@media(max-height:700px) and (max-width:520px){
+ #modelCase{max-height:calc(100dvh - 14px);padding:13px}
+ #modelCase .dHead{margin:0 0 4px}
+ #modelCase p,#modelCase .pair-context{margin:5px 0;font-size:13px;line-height:1.52}
+ #modelCase .pair-grid{margin:10px 0;padding-block:10px;row-gap:7px}
+ #modelCase .pair-buttons{margin:10px 0}
+ #pairFeedback{font-size:13px;line-height:1.52;padding:9px 12px}
+ #modelCase .pair-foot{line-height:1.5;margin-bottom:0}
+}
 </style>
 </head>
 <body><header><div class="rail topbar">
@@ -64,7 +120,7 @@ dialog{max-width:calc(100vw - 28px);width:680px;max-height:91vh;max-height:91dvh
 </section>
 <section class="desk">
 <div class="intro"><div><span class="tag" id="sampleTag">示例</span><h2 id="batchName">1688 兔耳手机支架</h2><span class="badge" id="sourceInfo">同款 2 色</span></div>
-<div class="actions"><button class="primary" type="button" data-act="walk">演练两款一起上架</button><button class="subtle" data-act="case" id="caseBtn">看实拍依据</button><button class="subtle" data-act="reset" id="resetBtn">重置示例</button></div></div>
+<div class="actions"><button class="primary" type="button" data-act="walk">演练两款一起上架</button><button class="subtle" type="button" id="modelStart" aria-haspopup="dialog">型号名称怎么填？</button><button class="subtle" data-act="case" id="caseBtn">看实拍依据</button><button class="subtle" data-act="reset" id="resetBtn">重置示例</button></div></div>
 <div id="statusCards" aria-label="按处理方式筛选" role="group"></div>
 <div class="tools"><div class="search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.6"/><path d="M16 16l5 5"/></svg>
 <input type="search" id="filter" aria-label="搜索货号或规格" placeholder="搜索货号或规格"></div>
@@ -89,9 +145,26 @@ dialog{max-width:calc(100vw - 28px);width:680px;max-height:91vh;max-height:91dvh
 </details>
 <details id="about"><summary>Ozon 上架工具怎么选？毛熊上架宝能帮我做什么？</summary><p>毛熊上架宝专注于 Ozon / Lotmi 精铺上架。从 1688、淘宝、天猫、拼多多、Ozon、Lotmi 采集商品，用 AI 制作俄语商品图和视频，写好俄语标题、商品描述、商品卖点、商品标签，一键把商品上架到 OZON 或 Lotmi 店铺销售。</p><p>此独立核对表免费。使用浏览器插件需要毛熊账号，AI 创作按积分使用。实拍案例分别展示手串的俄语套图与手机支架的上架操作。</p>
 <a href="https://www.thebear.cn/guides/choose-ozon-listing-tool/" target="_blank" rel="noreferrer">查看俄语商品套图和上架实录 ↗</a></details>
-<div class="foot"><span>毛熊上架宝 · 卖家工具　1.1</span><span><a href="https://www.thebear.cn/" target="_blank" rel="noreferrer">官网</a>　<a href="https://www.thebear.cn/docs/plugin-tutorial/#install" target="_blank" rel="noreferrer">安装教程 ↗</a></span></div>
+<div class="foot"><span>毛熊上架宝 · 卖家工具　1.2</span><span><a href="https://www.thebear.cn/" target="_blank" rel="noreferrer">官网</a>　<a href="https://www.thebear.cn/docs/plugin-tutorial/#install" target="_blank" rel="noreferrer">安装教程 ↗</a></span></div>
 </footer>
 </main>
+<dialog id="modelCase" aria-labelledby="modelHeading" aria-describedby="modelNote">
+ <div class="dHead"><h2 id="modelHeading">Ozon 上架，型号名称怎么填？</h2><button type="button" aria-label="关闭型号练习" class="x" id="modelClose">×</button></div>
+ <p id="modelNote">用毛熊上架宝把白、粉两款支架放到一张卡片。对照白款，改对粉款。</p>
+ <p class="pair-context">同款只差颜色。本例的型号名称用于合并。练习不提交商品。</p>
+ <div class="pair-grid" role="group" aria-label="白款作参照，只调整粉款示例">
+   <strong>字段</strong><strong><span class="swatch"></span>白款</strong><strong><span class="swatch pink"></span>粉款</strong>
+   <span>货号</span><span class="ref-val">DEMO-WHITE</span>
+   <select id="pairSku" aria-label="粉款货号"><option>DEMO-PINK</option><option>DEMO-WHITE</option></select>
+   <span>合并值</span><span class="ref-val">TZ-01</span>
+   <select id="pairGroup" aria-label="粉款合并值"><option>DEMO-PINK</option><option>TZ-01</option></select>
+   <span>颜色</span><span class="ref-val">白色</span>
+   <select id="pairColor" aria-label="粉款商品颜色"><option>粉色</option><option>白色</option></select>
+ </div>
+ <div id="pairFeedback" role="status" aria-live="polite" aria-atomic="true"></div>
+ <div class="pair-buttons"><button type="button" class="quiet" id="modelReset">重置练习</button><button type="button" class="primary" id="modelProof" disabled>对照买家页实拍</button></div>
+ <p class="pair-foot"><b>回到插件怎么做？</b> 核对品牌、类目和「合并为同一卡片」。毛熊上架宝会生成合并值，灰色框不用手填。先读字段说明，普通型号按实物填，「合并到相似商品」不能让买家切换颜色。</p>
+</dialog>
 <dialog id="walk" aria-labelledby="walkTitle" aria-describedby="walkNote">
   <div class="dHead"><h2 id="walkTitle">两款一起上架</h2><button type="button" aria-label="关闭演练" class="x" id="walkClose">×</button></div>
   <p id="walkNote">1688 兔耳手机支架 · 本地演练，不提交商品，不改你的表格。</p>
@@ -504,4 +577,45 @@ id('walkProof').addEventListener('click',()=>{
  evidence.querySelector('[data-pair="white"]').click();
  evidence.showModal();evidence.scrollTop=0;
 });
+
+// Only these fixed training options affect the feedback. Never read imported product data here.
+{
+ const lesson=id('modelCase'), feedback=id('pairFeedback'), proof=id('modelProof');
+ const choices=[
+  [id('pairSku'),'DEMO-PINK','货号重复。两款各用自己的货号，粉款选 DEMO-PINK。'],
+  [id('pairGroup'),'TZ-01','合并值不同。粉款误用了货号。要让买家切换颜色，粉款也选 TZ-01。'],
+  [id('pairColor'),'粉色','粉款的颜色选成了白色。按实物改回粉色，买家才分得清。']
+ ];
+ function gradePair(){
+  const issues=[];
+  for(const [control,answer,reason] of choices){
+   const wrong=control.value!==answer;
+   control.setAttribute('aria-invalid',String(wrong));
+   if(wrong)issues.push(reason);
+  }
+  proof.disabled=issues.length>0;
+  feedback.dataset.fix=String(proof.disabled);
+  const title=document.createElement('strong');
+  title.textContent=issues.length?'粉款有 '+issues.length+' 处要改':'填对了。货号分开，合并值相同。';
+  const notes=document.createElement(issues.length?'ul':'span');
+  for(const issue of issues){const li=document.createElement('li');li.textContent=issue;notes.append(li)}
+  if(!issues.length)notes.textContent='等平台处理后，再切换颜色核对主图、俄语标题和商品编号。';
+  feedback.replaceChildren(title,notes);
+ }
+ function resetPair(){
+  for(const [control] of choices)control.selectedIndex=0;
+  gradePair();lesson.scrollTop=0;
+ }
+ for(const [control] of choices)control.addEventListener('change',gradePair);
+ id('modelStart').addEventListener('click',()=>{resetPair();lesson.showModal();lesson.scrollTop=0});
+ id('modelClose').addEventListener('click',()=>lesson.close());
+ id('modelReset').addEventListener('click',()=>{resetPair();id('pairGroup').focus({preventScroll:true})});
+ proof.addEventListener('click',()=>{
+  if(proof.disabled)return;
+  lesson.close();
+  const evidence=id('evidence');
+  evidence.querySelector('[data-pair="white"]').click();
+  evidence.showModal();evidence.scrollTop=0;
+ });
+}
 </script></body></html>
