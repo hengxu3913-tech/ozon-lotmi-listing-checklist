@@ -98,6 +98,16 @@
 
 [![手串的一张俄语主图和七张副图](https://www.thebear.cn/assets/gallery/bracelet-ai-suite.jpg)](https://www.thebear.cn/guides/choose-ozon-listing-tool/#mx-gallery)
 
+## Ozon 批量上架前，怎么查不同颜色有没有用错主图？
+
+白色和粉色的货号、俄语标题都填对了，粉款文件夹里却也放了白款的主图。只对表格，可能看不出来。
+
+1. 解压[离线工具包](https://github.com/hengxu3913-tech/ozon-lotmi-listing-checklist/archive/refs/heads/main.zip)，用浏览器打开 [ozon-variant-photos.html](ozon-variant-photos.html)。点“试试两款放同一张图”，看看两张买家页实拍怎样对照，再换回粉款。放错图只用于演练。
+2. 点“选择多张主图”，每款选一张。文件名不同、文件内容完全相同也会归在一组。按货号检查商品颜色、款式和件数，给需要调整的款换图。可以将全部有效图片的核对结果导出为 CSV。
+3. 同色不同尺码可能共用图片，不同颜色的主图则要逐款确认。裁剪、压缩或修改图片信息后，工具可能无法识别相同画面。即使没有发现相同文件，也请逐张看图。
+
+图片和表格都在本机处理，不用登录，不上传商品资料，不连接店铺。想看俄语主图和副图怎样分工，可以看[两张手串原图做一套俄语商品图](https://www.thebear.cn/guides/ozon-jingpu-listing/#guide-bracelet)。
+
 ## 写俄语、做商品视频，手机上看一遍
 
 俄语标题和搜索标签先写买家能认出的品类，商品描述写清用途、包装和配件。手机端富内容可以用一张近景配一句卖点。确认套图后，可以用 AI 制作 20 秒商品视频，核对外观、颜色和展示动作，再决定是否采用。[图文与视频实操](https://www.thebear.cn/docs/plugin-tutorial/)
